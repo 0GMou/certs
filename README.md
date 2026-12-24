@@ -4,7 +4,19 @@
 
 The official catalog of certifications for the [application](https://github.com/0GMou/platform). A certification is a complete course, written in the format defined by the [standard](https://github.com/0GMou/standard).
 
-**Status:** the catalog is empty. The template for new certifications arrives in version 0.2, once the format is defined.
+**Status:** the catalog is empty and uses version 0.2 of the standard.
+
+## Add a certification
+
+You need the [validator](https://github.com/0GMou/standard/releases). The [author guide](https://github.com/0GMou/standard/blob/main/author-kit/guide.md) explains each step, also with an AI.
+
+```sh
+validator new certifications/<id>     # creates it from the empty template
+validator check certifications/<id>   # checks it
+validator index .                     # updates index.json
+```
+
+Every pull request is checked automatically.
 
 ## Contributing and security
 

@@ -4,7 +4,19 @@
 
 El catálogo oficial de certificaciones para la [aplicación](https://github.com/0GMou/platform). Una certificación es un curso completo, escrito en el formato que define el [estándar](https://github.com/0GMou/standard).
 
-**Estado:** el catálogo está vacío. La plantilla para crear certificaciones llega en la versión 0.2, cuando el formato esté definido.
+**Estado:** el catálogo está vacío y usa la versión 0.2 del estándar.
+
+## Añadir una certificación
+
+Necesitas el [validador](https://github.com/0GMou/standard/releases). La [guía del autor](https://github.com/0GMou/standard/blob/main/author-kit/guide.es.md) explica cada paso, también con una IA.
+
+```sh
+validator new certifications/<id>                   # la crea desde la plantilla vacía
+validator check certifications/<id> --language es   # la revisa
+validator index .                                   # actualiza index.json
+```
+
+Cada propuesta de cambio se revisa automáticamente.
 
 ## Contribuir y seguridad
 
