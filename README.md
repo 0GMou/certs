@@ -8,7 +8,7 @@ The official catalog of certifications for the [application](https://github.com/
 
 ## Add a certification
 
-You need the [validator](https://github.com/0GMou/standard/releases). The [author guide](https://github.com/0GMou/standard/blob/main/author-kit/guide.md) explains each step, also with an AI.
+You need the [validator](https://github.com/0GMou/standard#validator). The [author guide](https://github.com/0GMou/standard/blob/main/author-kit/guide.md) explains each step, also with an AI.
 
 ```sh
 validator new certifications/<id>     # creates it from the empty template

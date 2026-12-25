@@ -8,7 +8,7 @@ El catálogo oficial de certificaciones para la [aplicación](https://github.com
 
 ## Añadir una certificación
 
-Necesitas el [validador](https://github.com/0GMou/standard/releases). La [guía del autor](https://github.com/0GMou/standard/blob/main/author-kit/guide.es.md) explica cada paso, también con una IA.
+Necesitas el [validador](https://github.com/0GMou/standard/blob/main/README.es.md#validador). La [guía del autor](https://github.com/0GMou/standard/blob/main/author-kit/guide.es.md) explica cada paso, también con una IA.
 
 ```sh
 validator new certifications/<id>                   # la crea desde la plantilla vacía
