@@ -25,3 +25,5 @@ See the [contribution rules](https://github.com/0GMou/platform/blob/main/CONTRIB
 ## License
 
 [GNU AGPL 3.0](LICENSE).
+
+The names of products and brands belong to their owners. This catalog is not affiliated with any of them or endorsed by them.

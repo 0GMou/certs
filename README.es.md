@@ -25,3 +25,5 @@ Consulta las [normas de contribución](https://github.com/0GMou/platform/blob/ma
 ## Licencia
 
 [GNU AGPL 3.0](LICENSE).
+
+Los nombres de productos y marcas son de sus dueños. Este catálogo no está afiliado a ninguno de ellos ni cuenta con su respaldo.
