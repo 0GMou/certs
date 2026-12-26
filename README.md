@@ -4,7 +4,7 @@
 
 The official catalog of certifications for the [application](https://github.com/0GMou/platform). A certification is a complete course, written in the format defined by the [standard](https://github.com/0GMou/standard).
 
-**Status:** the catalog is empty and uses version 0.2 of the standard.
+**Status:** the catalog is empty and uses version 0.3 of the standard.
 
 ## Add a certification
 

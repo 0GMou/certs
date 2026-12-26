@@ -4,7 +4,7 @@
 
 El catálogo oficial de certificaciones para la [aplicación](https://github.com/0GMou/platform). Una certificación es un curso completo, escrito en el formato que define el [estándar](https://github.com/0GMou/standard).
 
-**Estado:** el catálogo está vacío y usa la versión 0.2 del estándar.
+**Estado:** el catálogo está vacío y usa la versión 0.3 del estándar.
 
 ## Añadir una certificación
 
