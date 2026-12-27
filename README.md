@@ -2,44 +2,40 @@
 
 <img src="https://raw.githubusercontent.com/0GMou/platform/main/brand/banner.svg" alt="" width="100%">
 
-# The official catalog
+# The catalog of 0GMou
 
-The catalog that comes linked in the application.<br>
-Each certification is a complete course, written in text files.
+Certifications to learn with theory, labs and mock exams.<br>
+Each one is a complete course, written in text files.
 
-[![CI](https://img.shields.io/github/actions/workflow/status/0GMou/certs/ci.yml?branch=main&style=flat-square&label=tests&labelColor=181818)](https://github.com/0GMou/certs/actions/workflows/ci.yml?query=branch%3Amain)
-[![License](https://img.shields.io/github/license/0GMou/certs?style=flat-square&label=license&labelColor=181818&color=d1121c)](LICENSE)
-
-**English** · [Español](README.es.md)
-
-[Add a certification](#add-a-certification) · [Author guide](https://github.com/0GMou/standard/blob/main/author-kit/guide.md) · [The application](https://github.com/0GMou/platform)
+**[The application](https://github.com/0GMou/platform)** · [The standard](https://github.com/0GMou/standard) · [Author guide](https://github.com/0GMou/standard/blob/main/author-kit/guide.md) · [Español](README.es.md)
 
 </div>
 
-> [!NOTE]
-> **The catalog is still empty**, and uses version 1.0 of the standard. To try the application in the meantime, link the fictional catalog of [mocks](https://github.com/0GMou/mocks).
+## Use it
 
-## What belongs here
+In the application, open **Catalog** and install the certification that you want. If this catalog is not there, choose **Link a catalog** and enter:
 
-Complete and original courses about any certification. Real exam questions, or material that you have no right to share, are not accepted.
+```text
+https://github.com/0GMou/certs
+```
 
-If you prefer to keep yours on your own, you do not need this repository: any folder or GitHub repository with the same format is linked in the application in the same way.
+## Publish your own
 
-## Add a certification
+This is one more catalog. With the same [standard](https://github.com/0GMou/standard) you can create yours in a folder or in a GitHub repository, and it is linked in the application in the same way. The [author guide](https://github.com/0GMou/standard/blob/main/author-kit/guide.md) explains each step, also with an AI.
 
-You need the [validator](https://github.com/0GMou/standard#validator). The [author guide](https://github.com/0GMou/standard/blob/main/author-kit/guide.md) explains each step, also with an AI.
+## Propose a change
+
+Corrections and complete, original courses are accepted. Real exam questions, or material that you have no right to share, are not. Before you begin, read the [contribution rules](https://github.com/0GMou/platform/blob/main/CONTRIBUTING.md).
+
+You need the [validator](https://github.com/0GMou/standard#validator), which also checks every pull request:
 
 ```sh
-validator new certifications/<id>     # creates it from the empty template
+validator new certifications/<id>     # creates one from the empty template
 validator check certifications/<id>   # checks it
 validator index .                     # updates index.json
 ```
 
-Every pull request is checked automatically.
-
-## Contributing and security
-
-See the [contribution rules](https://github.com/0GMou/platform/blob/main/CONTRIBUTING.md) and the [security policy](https://github.com/0GMou/platform/blob/main/SECURITY.md), shared by the four repositories of the project.
+Security problems are reported [in private](https://github.com/0GMou/platform/blob/main/SECURITY.md).
 
 ## License
 
