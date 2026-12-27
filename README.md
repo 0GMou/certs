@@ -25,7 +25,7 @@ This is one more catalog. With the same [standard](https://github.com/0GMou/stan
 
 ## Propose a change
 
-Corrections and complete, original courses are accepted. Real exam questions, or material that you have no right to share, are not. Before you begin, read the [contribution rules](https://github.com/0GMou/platform/blob/main/CONTRIBUTING.md).
+Corrections and complete, original courses are accepted. Real exam questions, or material that you have no right to share, are not. Before you begin, read the [contribution rules](https://github.com/0GMou/platform/blob/main/CONTRIBUTING.md). Contributors assign the rights over what they contribute, with [an agreement](https://github.com/0GMou/platform/blob/main/AGREEMENT.md) that is signed in the pull request itself.
 
 You need the [validator](https://github.com/0GMou/standard#validator), which also checks every pull request:
 

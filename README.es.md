@@ -25,7 +25,7 @@ Este es un catálogo más. Con el mismo [estándar](https://github.com/0GMou/sta
 
 ## Proponer un cambio
 
-Se admiten correcciones y cursos completos y originales. No se admiten preguntas reales de examen ni material que no tengas derecho a compartir. Antes de empezar, lee las [normas de contribución](https://github.com/0GMou/platform/blob/main/CONTRIBUTING.md).
+Se admiten correcciones y cursos completos y originales. No se admiten preguntas reales de examen ni material que no tengas derecho a compartir. Antes de empezar, lee las [normas de contribución](https://github.com/0GMou/platform/blob/main/CONTRIBUTING.md). Quien contribuye cede los derechos sobre lo que aporta, con [un acuerdo](https://github.com/0GMou/platform/blob/main/AGREEMENT.es.md) que se firma en la propia pull request.
 
 Necesitas el [validador](https://github.com/0GMou/standard/blob/main/README.es.md#validador), que también revisa cada propuesta en GitHub:
 
