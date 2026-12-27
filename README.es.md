@@ -13,6 +13,8 @@
 
 ## Usarlo
 
+Todavía no hay ninguna certificación publicada. Aparecerán aquí y en la aplicación.
+
 En la aplicación, abre **Catálogo** e instala la certificación que quieras. Si este catálogo no aparece, elige **Vincular un catálogo** y escribe:
 
 ```text

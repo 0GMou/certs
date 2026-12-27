@@ -13,6 +13,8 @@
 
 ## Use it
 
+No certification has been published yet. They will appear here and in the application.
+
 In the application, open **Catalog** and install the certification that you want. If this catalog is not there, choose **Link a catalog** and enter:
 
 ```text
