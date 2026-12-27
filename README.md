@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/0GMou/platform/main/brand/banner.svg" alt="" width="100%">
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/0GMou/platform/main/docs/images/catalog-small.svg">
+  <img src="https://raw.githubusercontent.com/0GMou/platform/main/docs/images/catalog.svg" alt="Choose what to learn. Complete courses, with theory, labs and mock exams" width="100%">
+</picture>
 
 # The catalog of 0GMou
-
-Certifications to learn with theory, labs and mock exams.<br>
-Each one is a complete course, written in text files.
 
 **[The application](https://github.com/0GMou/platform)** · [The standard](https://github.com/0GMou/standard) · [Author guide](https://github.com/0GMou/standard/blob/main/author-kit/guide.md) · [Español](README.es.md)
 

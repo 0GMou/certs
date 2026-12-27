@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/0GMou/platform/main/brand/banner.svg" alt="" width="100%">
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/0GMou/platform/main/docs/images/catalog-small.es.svg">
+  <img src="https://raw.githubusercontent.com/0GMou/platform/main/docs/images/catalog.es.svg" alt="Elige qué quieres aprender. Cursos completos, con teoría, laboratorios y simulacros" width="100%">
+</picture>
 
 # El catálogo de 0GMou
-
-Certificaciones para aprender con teoría, laboratorios y simulacros.<br>
-Cada una es un curso completo, escrito en archivos de texto.
 
 **[La aplicación](https://github.com/0GMou/platform/blob/main/README.es.md)** · [El estándar](https://github.com/0GMou/standard/blob/main/README.es.md) · [Guía del autor](https://github.com/0GMou/standard/blob/main/author-kit/guide.es.md) · [English](README.md)
 
