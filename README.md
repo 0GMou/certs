@@ -4,7 +4,7 @@
 
 The official catalog of certifications for the [application](https://github.com/0GMou/platform). A certification is a complete course, written in the format defined by the [standard](https://github.com/0GMou/standard).
 
-**Status:** the catalog is empty and uses version 0.3 of the standard.
+**Status:** the catalog is empty and uses version 1.0 of the standard.
 
 ## Add a certification
 
@@ -25,3 +25,5 @@ See the [contribution rules](https://github.com/0GMou/platform/blob/main/CONTRIB
 ## License
 
 [GNU AGPL 3.0](LICENSE).
+
+The names of products and brands belong to their owners. This catalog is not affiliated with any of them or endorsed by them.

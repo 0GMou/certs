@@ -4,7 +4,7 @@
 
 El catálogo oficial de certificaciones para la [aplicación](https://github.com/0GMou/platform). Una certificación es un curso completo, escrito en el formato que define el [estándar](https://github.com/0GMou/standard).
 
-**Estado:** el catálogo está vacío y usa la versión 0.3 del estándar.
+**Estado:** el catálogo está vacío y usa la versión 1.0 del estándar.
 
 ## Añadir una certificación
 
@@ -25,3 +25,5 @@ Consulta las [normas de contribución](https://github.com/0GMou/platform/blob/ma
 ## Licencia
 
 [GNU AGPL 3.0](LICENSE).
+
+Los nombres de productos y marcas son de sus dueños. Este catálogo no está afiliado a ninguno de ellos ni cuenta con su respaldo.
