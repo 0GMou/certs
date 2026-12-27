@@ -4,8 +4,8 @@
 
 # El catálogo oficial
 
-Las certificaciones que la aplicación ofrece desde el primer momento.<br>
-Cada una es un curso completo, escrito en archivos de texto.
+El catálogo que la aplicación ya trae vinculado.<br>
+Cada certificación es un curso completo, escrito en archivos de texto.
 
 [![CI](https://img.shields.io/github/actions/workflow/status/0GMou/certs/ci.yml?branch=main&style=flat-square&label=pruebas&labelColor=181818)](https://github.com/0GMou/certs/actions/workflows/ci.yml?query=branch%3Amain)
 [![Licencia](https://img.shields.io/github/license/0GMou/certs?style=flat-square&label=licencia&labelColor=181818&color=d1121c)](LICENSE)

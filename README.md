@@ -4,8 +4,8 @@
 
 # The official catalog
 
-The certifications that the application offers from the start.<br>
-Each one is a complete course, written in text files.
+The catalog that comes linked in the application.<br>
+Each certification is a complete course, written in text files.
 
 [![CI](https://img.shields.io/github/actions/workflow/status/0GMou/certs/ci.yml?branch=main&style=flat-square&label=tests&labelColor=181818)](https://github.com/0GMou/certs/actions/workflows/ci.yml?query=branch%3Amain)
 [![License](https://img.shields.io/github/license/0GMou/certs?style=flat-square&label=license&labelColor=181818&color=d1121c)](LICENSE)
